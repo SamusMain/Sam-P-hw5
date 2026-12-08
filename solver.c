@@ -55,6 +55,7 @@ if (run self with new coords as start == 1) {
 
 
 Basically it will see a new spot and run a test, pausing until that test is completed either by 4 dead ends (which returns 0 alllll the way back down the line) or until it reaches an end in which case it sets to 1 and ends the maze
+Edit: also remember to increment *moves by 1 or -1 for success or failure at each step
 */
 
 
