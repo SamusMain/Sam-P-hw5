@@ -4,4 +4,4 @@ void sort_results(struct Result results[],int count) {
     (void)results;(void)count;
 }
 
-//sorts the results by least to most moves probably, then would probly send them to ranking.c. I think
+//sorts the results by least to most moves
