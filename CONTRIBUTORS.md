@@ -1,7 +1,7 @@
 # Individual contribution record — HW5
 
 Name:
-GitHub username:
+GitHub username: SamusMain
 Git commit email (or GitHub noreply email):
 
 This is a solo assignment. Describe your own implementation and testing work.
